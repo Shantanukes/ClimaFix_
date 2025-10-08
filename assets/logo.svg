@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <style>
+    .logo-text { font-family: Arial, sans-serif; font-weight: bold; }
+    .main-text { font-size: 28px; }
+    .sub-text { font-size: 12px; }
+  </style>
+  <g fill="#0e8a5f">
+    <path d="M20,10 C15,10 10,15 10,20 L10,40 C10,45 15,50 20,50 L40,50 C45,50 50,45 50,40 L50,20 C50,15 45,10 40,10 L20,10 Z M20,15 L40,15 C42.5,15 45,17.5 45,20 L45,40 C45,42.5 42.5,45 40,45 L20,45 C17.5,45 15,42.5 15,40 L15,20 C15,17.5 17.5,15 20,15 Z" />
+    <path d="M25,20 L25,40 L35,30 L25,20 Z" />
+  </g>
+  <text x="60" y="35" fill="#0e8a5f" class="logo-text main-text">CLIMAFIX</text>
+  <text x="60" y="48" fill="#1a5f7a" class="logo-text sub-text">CLIMATE INNOVATION EXCHANGE</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#1a5f7a"/>
+  <circle cx="150" cy="100" r="50" fill="#f4f4f4"/>
+  <path d="M150 160 C 100 160, 60 220, 60 300 L 240 300 C 240 220, 200 160, 150 160 Z" fill="#f4f4f4"/>
+  <text x="150" y="270" font-family="Arial" font-size="24" text-anchor="middle" fill="#fff">Ashok J.</text>
+</svg>
